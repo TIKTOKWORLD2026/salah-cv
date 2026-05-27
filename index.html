@@ -1,0 +1,1107 @@
+
+
+<!DOCTYPE html>
+
+<html lang="ar" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Salah Eldin Saleh Hussein - CV</title>
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+    <style>
+
+        @import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;600;700;900&display=swap');
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body { 
+
+            font-family: 'Cairo', sans-serif; 
+
+            background: #000; 
+
+            color: #e5e5e5; 
+
+            line-height: 1.8;
+
+            background: radial-gradient(ellipse at top, #1a, #000);
+
+        }
+
+        .container { 
+
+            max-width: 1100px; 
+
+            margin: 30px auto; 
+
+            background: rgba(17, 17, 17, 0.75); 
+
+            backdrop-filter: blur(25px);
+
+            -webkit-backdrop-filter: blur(25px);
+
+            box-shadow: 0 8px 80px rgba(212, 175, 55, 0.4); 
+
+            border: 3px solid #D4AF37;
+
+            border-radius: 28px; 
+
+            overflow: hidden;
+
+            position: relative;
+
+        }
+
+        .lang-btn {
+
+            position: fixed;
+
+            top: 25px;
+
+            left: 25px;
+
+            background: rgba(212, 175, 55, 0.3);
+
+            color: #D4AF37;
+
+            border: 2px solid #D4AF37;
+
+            padding: 13px 26px;
+
+            border-radius: 35px;
+
+            cursor: pointer;
+
+            font-weight: 700;
+
+            z-index: 9999;
+
+            backdrop-filter: blur(20px);
+
+            transition: 0.4s;
+
+            font-family: 'Cairo', sans-serif;
+
+            font-size: 1em;
+
+        }
+
+        .lang-btn:hover { 
+
+            background: #D4AF37; 
+
+            color: #000; 
+
+            box-shadow: 0 0 40px rgba(212, 175, 55, 1);
+
+            transform: scale(1.08);
+
+        }
+
+        .header { 
+
+            background: linear-gradient(180deg, rgba(0,0,0,0.95) 0%, rgba(26,26,26,0.85) 100%); 
+
+            padding: 70px 40px 60px; 
+
+            text-align: center; 
+
+            border-bottom: 4px solid #D4AF37;
+
+            position: relative;
+
+        }
+
+        .quran {
+
+            font-family: 'Amiri', serif;
+
+            font-size: 1.8em;
+
+            margin-bottom: 40px;
+
+            color: #FFD700;
+
+            font-weight: 700;
+
+            text-shadow: 0 0 30px rgba(255, 215, 0, 1), 0 0 60px rgba(255, 215, 0, 0.6);
+
+            animation: quranSacred 4s ease-in-out infinite;
+
+            line-height: 2.2;
+
+            padding: 25px;
+
+        }
+
+        @keyframes quranSacred {
+
+            0%, 100% { 
+
+                opacity: 1; 
+
+                text-shadow: 0 0 30px rgba(255, 215, 0, 1), 0 0 60px rgba(255, 215, 0, 0.6);
+
+                transform: scale(1);
+
+            }
+
+            50% { 
+
+                opacity: 1; 
+
+                text-shadow: 0 0 45px rgba(255, 215, 0, 1), 0 0 90px rgba(255, 215, 0, 0.8);
+
+                transform: scale(1.02);
+
+            }
+
+        }
+
+        .logo {
+
+            width: 240px;
+
+            height: 240px;
+
+            margin: 0 auto 35px;
+
+            border-radius: 50%;
+
+            border: 6px solid #D4AF37;
+
+            box-shadow: 
+
+                0 0 80px rgba(212, 175, 55, 0.9), 
+
+                inset 0 0 50px rgba(212, 175, 55, 0.4),
+
+                0 0 120px rgba(212, 175, 55, 0.3);
+
+            background: url('https://i.postimg.cc/fRPdGcf5/macaron-1773097725261-edit-1622017595952679.jpg') center/cover, #000;
+
+            animation: logoRoyal 4s ease-in-out infinite;
+
+            position: relative;
+
+        }
+
+        .logo::before {
+
+            content: '';
+
+            position: absolute;
+
+            inset: -18px;
+
+            border-radius: 50%;
+
+            border: 3px solid rgba(212, 175, 55, 0.5);
+
+            animation: pulseRing 3s ease-in-out infinite;
+
+        }
+
+        .logo::after {
+
+            content: '';
+
+            position: absolute;
+
+            inset: -30px;
+
+            border-radius: 50%;
+
+            border: 2px solid rgba(212, 175, 55, 0.3);
+
+            animation: pulseRing 3s ease-in-out infinite 0.5s;
+
+        }
+
+        @keyframes logoRoyal {
+
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+
+            50% { transform: translateY(-15px) rotate(2deg); }
+
+        }
+
+        @keyframes pulseRing {
+
+            0%, 100% { transform: scale(1); opacity: 1; }
+
+            50% { transform: scale(1.15); opacity: 0.3; }
+
+        }
+
+        .header h1 { 
+
+            font-size: 3.8em; 
+
+            margin-bottom: 15px; 
+
+            font-weight: 900; 
+
+            color: #FFD700;
+
+            text-shadow: 
+
+                0 0 20px rgba(255, 215, 0, 1),
+
+                0 0 40px rgba(255, 215, 0, 0.8),
+
+                0 0 60px rgba(255, 215, 0, 0.6);
+
+            animation: namePulse 2s ease-in-out infinite;
+
+        }
+
+        @keyframes namePulse {
+
+            0%, 100% { filter: brightness(1); }
+
+            50% { filter: brightness(1.6); }
+
+        }
+
+        .header .title { 
+
+            font-size: 1.35em; 
+
+            color: #D4AF37; 
+
+            margin-bottom: 35px;
+
+            text-shadow: 0 0 15px rgba(212, 175, 55, 0.7);
+
+        }
+
+        .badges {
+
+            display: flex;
+
+            justify-content: center;
+
+            gap: 15px;
+
+            flex-wrap: wrap;
+
+            margin-bottom: 35px;
+
+        }
+
+        .badge {
+
+            background: rgba(212, 175, 55, 0.25);
+
+            border: 2px solid #D4AF37;
+
+            color: #D4AF37;
+
+            padding: 12px 24px;
+
+            border-radius: 25px;
+
+            font-size: 1em;
+
+            font-weight: 700;
+
+            backdrop-filter: blur(15px);
+
+            box-shadow: 0 4px 20px rgba(212, 175, 55, 0.4);
+
+        }
+
+        .contact { 
+
+            display: flex; 
+
+            justify-content: center; 
+
+            gap: 35px; 
+
+            flex-wrap: wrap; 
+
+        }
+
+        .contact a { 
+
+            color: #e5e5e5; 
+
+            text-decoration: none; 
+
+            font-weight: 600;
+
+            transition: 0.3s;
+
+            direction: ltr;
+
+            unicode-bidi: embed;
+
+            font-size: 1.1em;
+
+        }
+
+        .contact a:hover { color: #FFD700; transform: scale(1.1); text-shadow: 0 0 20px rgba(255, 215, 0, 0.9); }
+
+        .contact i { color: #D4AF37; margin-left: 10px; }
+
+        .btn-group { margin-top: 40px; }
+
+        .btn {
+
+            display: inline-block;
+
+            padding: 16px 38px;
+
+            margin: 0 12px;
+
+            border-radius: 40px;
+
+            text-decoration: none;
+
+            font-weight: 700;
+
+            transition: 0.4s;
+
+            font-size: 1.1em;
+
+        }
+
+        .btn-primary { 
+
+            background: linear-gradient(135deg, #FFD700, #D4AF37); 
+
+            color: #000; 
+
+            box-shadow: 0 6px 30px rgba(255, 215, 0, 0.6);
+
+        }
+
+        .btn-secondary { 
+
+            background: transparent; 
+
+            border: 3px solid #D4AF37; 
+
+            color: #D4AF37; 
+
+        }
+
+        .btn:hover { 
+
+            transform: translateY(-5px); 
+
+            box-shadow: 0 10px 40px rgba(255, 215, 0, 0.9);
+
+        }
+
+        .content { 
+
+            padding: 70px 40px; 
+
+            background: rgba(17, 17, 17, 0.7);
+
+        }
+
+        .section { margin-bottom: 70px; }
+
+        .section h2 { 
+
+            color: #FFD700; 
+
+            font-size: 2.4em;
+
+            margin-bottom: 35px;
+
+            padding-bottom: 20px;
+
+            font-weight: 800;
+
+            text-shadow: 0 0 20px rgba(255, 215, 0, 0.7);
+
+            position: relative;
+
+        }
+
+        .section h2::after {
+
+            content: '';
+
+            position: absolute;
+
+            bottom: 0;
+
+            right: 0;
+
+            width: 120px;
+
+            height: 5px;
+
+            background: linear-gradient(90deg, #D4AF37, transparent);
+
+            border-radius: 3px;
+
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.9);
+
+        }
+
+        .summary { font-size: 1.2em; color: #c5c5c5; line-height: 2; }
+
+        .grid-2 {
+
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 35px;
+
+        }
+
+        .personal-box {
+
+            background: rgba(26, 26, 0.8);
+
+            backdrop-filter: blur(20px);
+
+            padding: 40px;
+
+            border-radius: 20px;
+
+            border-right: 5px solid #D4AF37;
+
+            border: 2px solid rgba(212, 175, 55, 0.5);
+
+        }
+
+        .personal-box h3 { color: #FFD700; margin-bottom: 25px; font-size: 1.5em; }
+
+        .personal-box p { margin-bottom: 18px; color: #c5c5c5; font-size: 1.05em; }
+
+        .personal-box strong { color: #D4AF37; }
+
+        .phone { direction: ltr; unicode-bidi: embed; display: inline-block; }
+
+        .exp-card {
+
+            background: rgba(26, 26, 26, 0.8);
+
+            backdrop-filter: blur(20px);
+
+            border: 2px solid rgba(42, 42, 42, 0.8);
+
+            padding: 45px;
+
+            border-radius: 20px;
+
+            margin-bottom: 30px;
+
+            border-right: 4px solid #D4AF37;
+
+        }
+
+        .exp-card h3 { color: #FFD700; font-size: 1.7em; margin-bottom: 15px; }
+
+        .exp-card h4 { color: #fff; font-size: 1.25em; margin-bottom: 18px; }
+
+        .exp-card p { color: #b5b5b5; font-size: 1.05em; }
+
+        .tags {
+
+            display: flex;
+
+            flex-wrap: wrap;
+
+            gap: 12px;
+
+            margin-top: 25px;
+
+        }
+
+        .tag {
+
+            background: rgba(212, 175, 55, 0.2);
+
+            border: 2px solid #D4AF37;
+
+            color: #D4AF37;
+
+            padding: 10px 20px;
+
+            border-radius: 22px;
+
+            font-size: 0.9em;
+
+            font-weight: 600;
+
+        }
+
+        .skills-grid {
+
+            display: grid;
+
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+
+            gap: 35px;
+
+        }
+
+        .skill-item { margin-bottom: 28px; }
+
+        .skill-name { 
+
+            display: flex; 
+
+            justify-content: space-between; 
+
+            margin-bottom: 14px; 
+
+            font-weight: 600; 
+
+            color: #e5e5e5;
+
+            font-size: 1.05em;
+
+        }
+
+        .skill-bar {
+
+            background: #2a2a2a;
+
+            height: 16px;
+
+            border-radius: 12px;
+
+            overflow: hidden;
+
+            border: 1px solid #3a3a3a;
+
+        }
+
+        .skill-fill {
+
+            height: 100%;
+
+            background: linear-gradient(90deg, #D4AF37, #FFD700, #D4AF37);
+
+            border-radius: 12px;
+
+            box-shadow: 0 0 25px rgba(255, 215, 0, 0.9);
+
+        }
+
+        .lang-box {
+
+            background: rgba(26, 26, 0.8);
+
+            backdrop-filter: blur(20px);
+
+            padding: 25px;
+
+            border-radius: 16px;
+
+            margin-bottom: 18px;
+
+            border: 2px solid rgba(42, 42, 42, 0.8);
+
+        }
+
+        .lang-box strong { color: #FFD700; font-size: 1.1em; }
+
+        .footer {
+
+            background: #000000;
+
+            color: #888;
+
+            text-align: center;
+
+            padding: 45px;
+
+            border-top: 4px solid #D4AF37;
+
+        }
+
+        .en { display: none; }
+
+        [dir="ltr"] .section h2::after { right: auto; left: 0; }
+
+        [dir="ltr"] .personal-box { border-right: none; border-left: 5px solid #D4AF37; }
+
+        [dir="ltr"] .lang-btn { left: auto; right: 25px; }
+
+        [dir="ltr"] .exp-card { border-left: 4px solid #D4AF37; border-right: none; }
+
+        @media (max-width: 768px) {
+
+            .grid-2 { grid-template-columns: 1fr; }
+
+            .header { padding: 50px 20px; }
+
+            .content { padding: 40px 20px; }
+
+            .header h1 { font-size: 2.5em; }
+
+            .logo { width: 180px; height: 180px; }
+
+            .quran { font-size: 1.3em; }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <button class="lang-btn" onclick="toggleLang()">English</button>
+
+        
+
+        <div class="header">
+
+            <div class="quran">﴿وَقُلِ اعْمَلُوا فَسَيَرَى اللَّهُ عَمَلَكُمْ وَرَسُولُهُ وَالْمُؤْمِنُونَ﴾</div>
+
+            <div class="logo"></div>
+
+            
+
+            <h1 class="ar">صلاح الدين صالح حسين</h1>
+
+            <h1 class="en">Salah Eldin Saleh Hussein</h1>
+
+            
+
+            <div class="title ar">30+ سنة قيادة تنفيذية | التجارة والمقاولات | لوجستيات النفط والغاز | العمليات الإنسانية</div>
+
+            <div class="title en">30+ Years Executive Leader | Trade & Contracting | Oil & Gas Logistics | Humanitarian Operations</div>
+
+            
+
+            <div class="badges">
+
+                <div class="badge ar">درجة الامتياز الحكومي العراقي</div>
+
+                <div class="badge en">Iraqi Government Excellence Grade</div>
+
+                <div class="badge ar">التصنيف التجاري</div>
+
+                <div class="badge en">Commercial Classification</div>
+
+                <div class="badge ar">خبرة WHO & UN</div>
+
+                <div class="badge en">WHO & UN Experience</div>
+
+            </div>
+
+            
+
+            <div class="contact">
+
+                <a href="tel:+9647501700795"><i class="fas fa-phone"></i> <span class="phone">+964 750 170 0795</span></a>
+
+                <a href="mailto:llordone@gmail.com"><i class="fas fa-envelope"></i> llordone@gmail.com</a>
+
+                <a href="#"><i class="fab fa-linkedin"></i> LinkedIn</a>
+
+            </div>
+
+            
+
+            <div class="btn-group">
+
+                <a href="#contact" class="btn btn-primary ar">تواصل معي</a>
+
+                <a href="#contact" class="btn btn-primary en">Contact Me</a>
+
+                <a href="#portfolio" class="btn btn-secondary ar">معرض الأعمال</a>
+
+                <a href="#portfolio" class="btn btn-secondary en">View Portfolio</a>
+
+            </div>
+
+        </div>
+
+        
+
+        <div class="content">
+
+            <div class="section">
+
+                <h2 class="ar">الملخص التنفيذي</h2>
+
+                <h2 class="en">Executive Summary</h2>
+
+                <p class="summary ar">أكثر من 30 عاماً من الخبرة الواسعة في التجارة والمقاولات واللوجستيات والعمليات الإنسانية وإدارة المشاريع وسلاسل التوريد. حاصل على درجة الامتياز من الحكومة العراقية في التصنيف التجاري. سجل حافل في قيادة العمليات المعقدة عبر القطاعات الحكومية والنفط والغاز والإنسانية الدولية.</p>
+
+                <p class="summary en">Over 30 years of extensive experience in trade, contracting, logistics, humanitarian operations, project management, and supply chain. Awarded Excellence Grade by the Iraqi Government in commercial classification. Proven track record in leading complex operations across government, oil & gas, and international humanitarian sectors.</p>
+
+            </div>
+
+
+            <div class="section grid-2">
+
+                <div>
+
+                    <h2 class="ar">نظرة مهنية</h2>
+
+                    <h2 class="en">Professional Overview</h2>
+
+                    <p class="ar">خبرة واسعة في إدارة المشاريع التجارية والمقاولات العامة والاستيراد والتصدير والمناقصات الحكومية والخاصة.</p>
+
+                    <p class="en">Extensive experience in managing commercial projects and general contracting, import and export, and government and private tenders.</p>
+
+                </div>
+
+                <div class="personal-box">
+
+                    <h3 class="ar">البيانات الشخصية</h3>
+
+                    <h3 class="en">Personal Details</h3>
+
+                    <p><strong class="ar">تاريخ الميلاد:</strong><strong class="en">Date of Birth:</strong> 1968-03-29</p>
+
+                    <p><strong class="ar">الجنسية:</strong><strong class="en">Nationality:</strong> <span class="ar">عراقي</span><span class="en">Iraqi</span></p>
+
+                    <p><strong class="ar">الهاتف:</strong><strong class="en">Phone:</strong> <span class="phone">+964 750 170 0795</span><br><span class="phone">+964 771 634 4443</span></p>
+
+                </div>
+
+            </div>
+
+
+            <div class="section">
+
+                <h2 class="ar">الخبرات المهنية</h2>
+
+                <h2 class="en">Professional Experience</h2>
+
+                
+
+                <div class="exp-card">
+
+                    <h3 class="ar">التجارة والمقاولات العامة</h3>
+
+                    <h3 class="en">Trade & General Contracting</h3>
+
+                    <h4 class="ar">درجة الامتياز الحكومي العراقي</h4>
+
+                    <h4 class="en">Iraqi Government Excellence Grade</h4>
+
+                    <p class="ar">حاصل على درجة الامتياز من الحكومة العراقية في التصنيف التجاري. خبرة واسعة في إدارة المشاريع التجارية والمقاولات العامة والاستيراد والتصدير والمناقصات الحكومية والخاصة.</p>
+
+                    <p class="en">Awarded Excellence Grade by the Iraqi Government in commercial classification. Extensive experience in managing commercial projects and general contracting, import and export, and government and private tenders.</p>
+
+                    <div class="tags">
+
+                        <span class="tag ar">مناقصات حكومية كبرى</span><span class="tag en">Major Government Tenders</span>
+
+                        <span class="tag ar">التجارة الدولية</span><span class="tag en">International Trade</span>
+
+                        <span class="tag ar">مشاريع البناء</span><span class="tag en">Construction Projects</span>
+
+                        <span class="tag ar">إدارة سلسلة التوريد</span><span class="tag en">Supply Chain Management</span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="exp-card">
+
+                    <h3 class="ar">قطاع النفط والغاز</h3>
+
+                    <h3 class="en">Oil & Gas Sector</h3>
+
+                    <h4 class="ar">عمليات اللوجستيات وسلسلة التوريد</h4>
+
+                    <h4 class="en">Logistics & Supply Chain Operations</h4>
+
+                    <p class="ar">دعم العمليات اللوجستية لشركات النفط العالمية في العراق. خبير في التخليص الجمركي واستيراد معدات النفط وإدارة المستودعات والخدمات اللوجستية لحقول النفط.</p>
+
+                    <p class="en">Supporting logistics operations for international oil companies in Iraq. Expert in customs clearance, import of oil equipment, warehouse management, and logistics services for oil fields.</p>
+
+                    <div class="tags">
+
+                        <span class="tag ar">لوجستيات حقول النفط</span><span class="tag en">Oil Field Logistics</span>
+
+                        <span class="tag ar">استيراد المعدات</span><span class="tag en">Equipment Import</span>
+
+                        <span class="tag ar">التخليص الجمركي</span><span class="tag en">Customs Clearance</span>
+
+                        <span class="tag ar">إدارة المستودعات</span><span class="tag en">Warehouse Management</span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="exp-card">
+
+                    <h3 class="ar">منظمة الصحة العالمية والمنظمات الإنسانية</h3>
+
+                    <h3 class="en">WHO & Humanitarian Organizations</h3>
+
+                    <h4 class="ar">منظمة الصحة العالمية WHO - العراق</h4>
+
+                    <h4 class="en">World Health Organization WHO - Iraq</h4>
+
+                    <p class="ar">إدارة سلسلة التوريد واللوجستيات للبرامج الصحية. تنسيق الشحنات الدولية والمحلية للأدوية والمعدات الطبية. إدارة التخزين البارد للقاحات وعمليات الاستجابة للطوارئ.</p>
+
+                    <p class="en">Supply chain management and logistics for health programs. Coordination of international and local shipments of medicines and medical equipment. Cold storage management for vaccines and emergency response operations.</p>
+
+                    <div class="tags">
+
+                        <span class="tag ar">سلسلة التوريد الطبية</span><span class="tag en">Medical Supply Chain</span>
+
+                        <span class="tag ar">الاستجابة للطوارئ</span><span class="tag en">Emergency Response</span>
+
+                        <span class="tag ar">سلسلة التبريد للقاحات</span><span class="tag en">Vaccine Cold Chain</span>
+
+                        <span class="tag ar">توزيع المساعدات</span><span class="tag en">Aid Distribution</span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="exp-card">
+
+                    <h3 class="ar">إدارة اللوجستيات العسكرية</h3>
+
+                    <h3 class="en">Military Logistics Management</h3>
+
+                    <h4 class="ar">العمليات الاستراتيجية</h4>
+
+                    <h4 class="en">Strategic Operations</h4>
+
+                    <p class="ar">خبرة في تنسيق العمليات اللوجستية العسكرية وإدارة سلاسل الإمداد في البيئات المعقدة والصراعات. التخطيط الاستراتيجي للموارد والتموين في ظل الظروف القصوى.</p>
+
+                    <p class="en">Experience coordinating military logistics operations and managing supply chains in complex environments and conflicts. Strategic planning for resources and provisioning under extreme conditions.</p>
+
+                    <div class="tags">
+
+                        <span class="tag ar">البيئات المعقدة</span><span class="tag en">Complex Environments</span>
+
+                        <span class="tag ar">التخطيط الاستراتيجي</span><span class="tag en">Strategic Planning</span>
+
+                        <span class="tag ar">إدارة الموارد</span><span class="tag en">Resource Management</span>
+
+                        <span class="tag ar">العمليات الميدانية</span><span class="tag en">Field Operations</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="section">
+
+                <h2 class="ar">المهارات والمؤهلات</h2>
+
+                <h2 class="en">Skills & Qualifications</h2>
+
+                <div class="skills-grid">
+
+                    <div>
+
+                        <h3 class="ar" style="color:#FFD700;margin-bottom:20px;">المهارات التقنية</h3>
+
+                        <h3 class="en" style="color:#FFD700;margin-bottom:20px;">Technical Skills</h3>
+
+                        <div class="skill-item">
+
+                            <div class="skill-name"><span>SAP, Oracle ERP</span><span>95%</span></div>
+
+                            <div class="skill-bar"><div class="skill-fill" style="width: 95%"></div></div>
+
+                        </div>
+
+                        <div class="skill-item">
+
+                            <div class="skill-name"><span class="ar">إدارة المشاريع - PMP</span><span class="en">Project Management - PMP</span><span>90%</span></div>
+
+                            <div class="skill-bar"><div class="skill-fill" style="width: 90%"></div></div>
+
+                        </div>
+
+                        <div class="skill-item">
+
+                            <div class="skill-name"><span class="ar">تحليل البيانات</span><span class="en">Data Analysis</span><span>88%</span></div>
+
+                            <div class="skill-bar"><div class="skill-fill" style="width: 88%"></div></div>
+
+                        </div>
+
+                        <div class="skill-item">
+
+                            <div class="skill-name"><span class="ar">البرمجة</span><span class="en">Programming</span><span>85%</span></div>
+
+                            <div class="skill-bar"><div class="skill-fill" style="width: 85%"></div></div>
+
+                        </div>
+
+                    </div>
+
+                    <div>
+
+                        <h3 class="ar" style="color:#FFD700;margin-bottom:20px;">اللغات</h3>
+
+                        <h3 class="en" style="color:#FFD700;margin-bottom:20px;">Languages</h3>
+
+                        <div class="lang-box">
+
+                            <strong class="ar">العربية</strong><strong class="en">Arabic</strong> - <span class="ar">اللغة الأم</span><span class="en">Native</span>
+
+                        </div>
+
+                        <div class="lang-box">
+
+                            <strong class="ar">الكردية</strong><strong class="en">Kurdish</strong> - <span class="ar">جيد جداً</span><span class="en">Very Good</span>
+
+                        </div>
+
+                        <div class="lang-box">
+
+                            <strong class="ar">الانكليزية</strong><strong class="en">English</strong> - <span class="ar">متوسط</span><span class="en">Medium</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="section">
+
+                <h2 class="ar">التعليم</h2>
+
+                <h2 class="en">Education</h2>
+
+                <div class="exp-card">
+
+                    <h3 class="ar">بكالوريوس</h3>
+
+                    <h3 class="en">Bachelor's Degree</h3>
+
+                    <p class="ar">دورات متخصصة معتمدة</p>
+
+                    <p class="en">Certified Specialized Courses</p>
+
+                    <div class="tags">
+
+                        <span class="tag ar">إدارة اللوجستيات</span><span class="tag en">Logistics Management</span>
+
+                        <span class="tag ar">سلسلة التوريد</span><span class="tag en">Supply Chain</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="section">
+
+                <h2 class="ar">فلسفة القيادة</h2>
+
+                <h2 class="en">Leadership Philosophy</h2>
+
+                <p class="ar">القيادة بالقدوة والعمل الميداني المباشر. أؤمن أن القائد الناجح هو من يكون في المقدمة، يحل المشاكل على الأرض، ويبني فرقاً قادرة على تحقيق الكفاءة التشغيلية والتميز في الخدمة تحت أصعب الظروف.</p>
+
+                <p class="en">Leading by example and direct field work. I believe a successful leader is one who is at the forefront, solving problems on the ground, and building teams capable of achieving operational efficiency and service excellence under the most difficult conditions.</p>
+
+            </div>
+
+
+            <div class="section" id="contact">
+
+                <h2 class="ar">تواصل معي</h2>
+
+                <h2 class="en">Get In Touch</h2>
+
+                <div class="personal-box">
+
+                    <p><i class="fas fa-phone" style="color:#D4AF37;"></i> <strong class="ar">الهاتف:</strong><strong class="en">Phone:</strong> <span class="phone">+964 750 170 0795</span> | <span class="phone">+964 771 634 4443</span></p>
+
+                    <p><i class="fas fa-envelope" style="color:#D4AF37;"></i> <strong class="ar">البريد:</strong><strong class="en">Email:</strong> llordone@gmail.com</p>
+
+                    <p><i class="fas fa-map-marker-alt" style="color:#D4AF37;"></i> <strong class="ar">الموقع:</strong><strong class="en">Location:</strong> <span class="ar">العراق</span><span class="en">Iraq</span></p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        
+
+        <div class="footer">
+
+            <p>© 2024 Salah Eldin Saleh Hussein. <span class="ar">جميع الحقوق محفوظة.</span><span class="en">All rights reserved.</span></p>
+
+        </div>
+
+    </div>
+
+
+    <script>
+
+        function toggleLang() {
+
+            const ar = document.querySelectorAll('.ar');
+
+            const en = document.querySelectorAll('.en');
+
+            const btn = document.querySelector('.lang-btn');
+
+            const html = document.documentElement;
+
+            
+
+            if (btn.textContent === 'English') {
+
+                ar.forEach(el => el.style.display = 'none');
+
+                en.forEach(el => el.style.display = 'inline');
+
+                btn.textContent = 'عربي';
+
+                html.setAttribute('lang', 'en');
+
+                html.setAttribute('dir', 'ltr');
+
+            } else {
+
+                ar.forEach(el => el.style.display = 'inline');
+
+                en.forEach(el => el.style.display = 'none');
+
+                btn.textContent = 'English';
+
+                html.setAttribute('lang', 'ar');
+
+                html.setAttribute('dir', 'rtl');
+
+            }
+
+        }
+
+    </script>
+
+</body>
+
+</html>
+
+
